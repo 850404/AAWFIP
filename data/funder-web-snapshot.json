@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T11:59:32.488Z",
+  "generatedAt": "2026-12-18T11:42:09.570Z",
   "funders": {
     "wellcome-trust": {
       "name": "Wellcome Trust",
       "url": "https://wellcome.org/research-funding/schemes",
       "contentHash": "a6df7d9b793c4c5e2cb986f79ae4f737176565ab1cdfb563cffab7a98a596dad",
-      "lastChecked": "2026-12-17T11:58:56.070Z",
+      "lastChecked": "2026-12-18T11:41:36.301Z",
       "lastChanged": "2026-12-16T01:40:00.321Z",
       "status": "ok",
       "error": null
@@ -14,7 +14,7 @@
       "name": "Tiny Beam Fund",
       "url": "https://tinybeamfund.org/About-Us",
       "contentHash": null,
-      "lastChecked": "2026-12-17T11:58:56.909Z",
+      "lastChecked": "2026-12-18T11:41:36.877Z",
       "lastChanged": null,
       "status": "error",
       "error": "fetch failed"
@@ -22,9 +22,9 @@
     "animal-charity-evaluators": {
       "name": "Animal Charity Evaluators (ACE)",
       "url": "https://animalcharityevaluators.org/movement-grants/",
-      "contentHash": "cf3070194b3897fd1ba82f36f6a3ee840ff95478915f4106c7d0e62f2a4afb99",
-      "lastChecked": "2026-12-17T11:59:07.906Z",
-      "lastChanged": "2026-12-16T16:23:37.785Z",
+      "contentHash": "dd815ddd85d3624dd9b85ae484aeae48800a11cbd5f5a7306497d71c7a922f4e",
+      "lastChecked": "2026-12-18T11:41:47.874Z",
+      "lastChanged": "2026-12-18T11:41:47.874Z",
       "status": "ok",
       "error": null
     },
@@ -32,7 +32,7 @@
       "name": "Templeton World Charity Foundation (TWCF)",
       "url": "https://www.templetonworldcharity.org/our-priorities",
       "contentHash": "4e1361f278e7f13c184cbbdc9fb15927231e9b14b2be95d53ebc0b8a418c35ba",
-      "lastChecked": "2026-12-17T11:59:08.495Z",
+      "lastChecked": "2026-12-18T11:41:48.463Z",
       "lastChanged": "2026-09-23T10:21:49.199Z",
       "status": "ok",
       "error": null
@@ -40,18 +40,18 @@
     "ea-animal-welfare-fund": {
       "name": "EA Funds — Animal Welfare Fund (AWF)",
       "url": "https://funds.effectivealtruism.org/funds/animal-welfare",
-      "contentHash": "3e93d3804a26c79e1b34de9c2bf63d3ae8f95f7e92fb11048b9475588aa4a908",
-      "lastChecked": "2026-12-17T11:59:09.709Z",
-      "lastChanged": "2026-11-25T16:18:09.467Z",
+      "contentHash": "9ef9acc692d924ca8fe97195d4b333af8c543630977d187cad3161eb3c3ebc34",
+      "lastChecked": "2026-12-18T11:41:49.657Z",
+      "lastChanged": "2026-12-18T11:41:49.657Z",
       "status": "ok",
       "error": null
     },
     "animal-welfare-foundation-bva": {
       "name": "Animal Welfare Foundation (British Veterinary Association)",
       "url": "https://www.animalwelfarefoundation.org.uk/about-us/",
-      "contentHash": "8e3b3283358bdb5309f7b590ff3fc29c5887494c0ec63be62e0b405984f48c69",
-      "lastChecked": "2026-12-17T11:59:10.675Z",
-      "lastChanged": "2026-12-16T16:23:41.161Z",
+      "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lastChecked": "2026-12-18T11:41:50.411Z",
+      "lastChanged": "2026-12-18T11:41:50.411Z",
       "status": "ok",
       "error": null
     },
@@ -59,7 +59,7 @@
       "name": "Animal Welfare Institute (AWI)",
       "url": "https://awionline.org/content/funding-opportunities-awi",
       "contentHash": null,
-      "lastChecked": "2026-12-17T11:59:11.521Z",
+      "lastChecked": "2026-12-18T11:41:51.237Z",
       "lastChanged": null,
       "status": "error",
       "error": "HTTP 403"
@@ -68,7 +68,7 @@
       "name": "AZA Animal Care & Wellbeing Grants Fund",
       "url": "https://www.aza.org/animal-care-and-wellbeing-grants-fund",
       "contentHash": null,
-      "lastChecked": "2026-12-17T11:59:12.110Z",
+      "lastChecked": "2026-12-18T11:41:51.798Z",
       "lastChanged": null,
       "status": "error",
       "error": "HTTP 403"
@@ -77,7 +77,7 @@
       "name": "Gates Foundation (formerly Bill & Melinda Gates Foundation)",
       "url": "https://www.gatesfoundation.org/about/how-we-work/grant-opportunities",
       "contentHash": "1102cefd2d36b110d995bb289e14aa90969fd99a0c43c626bbf3592485e74e44",
-      "lastChecked": "2026-12-17T11:59:12.831Z",
+      "lastChecked": "2026-12-18T11:41:52.393Z",
       "lastChanged": "2026-11-13T13:30:37.253Z",
       "status": "ok",
       "error": null
@@ -86,7 +86,7 @@
       "name": "U.S. Agency for International Development (USAID)",
       "url": "https://en.wikipedia.org/wiki/United_States_Agency_for_International_Development",
       "contentHash": "539c0923f1ef0eb46183d02adeb3efb167dbaa7228b148eb11fcbf4d7243296d",
-      "lastChecked": "2026-12-17T11:59:13.392Z",
+      "lastChecked": "2026-12-18T11:41:52.945Z",
       "lastChanged": "2026-12-17T11:59:13.392Z",
       "status": "ok",
       "error": null
@@ -94,9 +94,9 @@
     "eu-horizon-europe": {
       "name": "EU Horizon Europe (European Commission)",
       "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en",
-      "contentHash": "ae162bf51068cb01e191b62b302ecfa6ea0c506c9c0671ab9d6eb6b114b1331b",
-      "lastChecked": "2026-12-17T11:59:13.930Z",
-      "lastChanged": "2026-12-08T17:18:48.392Z",
+      "contentHash": "e5f05d7f1067c5b40416bccda95ff043324dfc2b69a7a0964f0455c3de1066b6",
+      "lastChecked": "2026-12-18T11:41:53.737Z",
+      "lastChanged": "2026-12-18T11:41:53.737Z",
       "status": "ok",
       "error": null
     },
@@ -104,7 +104,7 @@
       "name": "Senterra Funders (formerly Farmed Animal Funders / FAF)",
       "url": "https://www.senterrafunders.org/",
       "contentHash": "c532f2514773d1ab1fc69f746454970af144a40bc17af56300b4a2057434da27",
-      "lastChecked": "2026-12-17T11:59:14.888Z",
+      "lastChecked": "2026-12-18T11:41:54.426Z",
       "lastChanged": "2026-09-24T10:37:20.496Z",
       "status": "ok",
       "error": null
@@ -112,9 +112,9 @@
     "fao": {
       "name": "Food and Agriculture Organization of the United Nations (FAO)",
       "url": "https://www.fao.org/home/en",
-      "contentHash": "5fdd866fc0be9a6c901e0c2ea0055ccefea75f7290712895071260f0797a14c8",
-      "lastChecked": "2026-12-17T11:59:15.487Z",
-      "lastChanged": "2026-12-17T11:59:15.487Z",
+      "contentHash": "aa1540d426b958298bde220981293fecb23410d5d33df7caf4d32a9688e167a2",
+      "lastChecked": "2026-12-18T11:41:55.172Z",
+      "lastChanged": "2026-12-18T11:41:55.172Z",
       "status": "ok",
       "error": null
     },
@@ -122,7 +122,7 @@
       "name": "The Joanna Toole Foundation (JTF)",
       "url": "https://www.joannatoolefoundation.org/",
       "contentHash": "6eb761dd5709b183e9e13d20feb6934e2d75ee5918fd2aa7b1b5eb79ff160fef",
-      "lastChecked": "2026-12-17T11:59:16.297Z",
+      "lastChecked": "2026-12-18T11:41:55.755Z",
       "lastChanged": "2026-11-19T14:47:35.774Z",
       "status": "ok",
       "error": null
@@ -130,9 +130,9 @@
     "pew-charitable-trusts": {
       "name": "The Pew Charitable Trusts",
       "url": "https://www.pew.org/en/topics/protect-marine-life",
-      "contentHash": "683c60c43a35911c1dca2e724e7ce670c2b7a0263f21e45d2946f6a32a5fece0",
-      "lastChecked": "2026-12-17T11:59:17.446Z",
-      "lastChanged": "2026-12-16T01:40:22.211Z",
+      "contentHash": "c590e28096e511e84d236caf635859a990b0132c6d730642b7358073b0f07401",
+      "lastChecked": "2026-12-18T11:41:57.255Z",
+      "lastChanged": "2026-12-18T11:41:57.255Z",
       "status": "ok",
       "error": null
     },
@@ -140,7 +140,7 @@
       "name": "The Rockefeller Foundation",
       "url": "https://www.rockefellerfoundation.org/what-we-do/food/",
       "contentHash": "068b907f244baf6ff464a2cdab4fc5f8cbe4802c6b11d4617b8d92affd72591a",
-      "lastChecked": "2026-12-17T11:59:19.439Z",
+      "lastChecked": "2026-12-18T11:41:59.733Z",
       "lastChanged": "2026-12-11T22:32:46.675Z",
       "status": "ok",
       "error": null
@@ -149,7 +149,7 @@
       "name": "Morris Animal Foundation",
       "url": "https://www.morrisanimalfoundation.org/apply",
       "contentHash": "28173fe26410b4a08b04eece4703001e280ccd2ac016800222c729985bb86d78",
-      "lastChecked": "2026-12-17T11:59:20.175Z",
+      "lastChecked": "2026-12-18T11:42:00.330Z",
       "lastChanged": "2026-12-04T06:28:16.808Z",
       "status": "ok",
       "error": null
@@ -158,7 +158,7 @@
       "name": "Norad (Norwegian Agency for Development Cooperation)",
       "url": "https://www.norad.no/en/front/thematic-areas/climate-change-and-environment/fish-for-development/",
       "contentHash": null,
-      "lastChecked": "2026-12-17T11:59:20.864Z",
+      "lastChecked": "2026-12-18T11:42:00.920Z",
       "lastChanged": null,
       "status": "error",
       "error": "HTTP 404"
@@ -167,7 +167,7 @@
       "name": "Compassion in World Farming (CIWF)",
       "url": "https://www.ciwf.org.uk/farm-animals/fish/fish-welfare/",
       "contentHash": null,
-      "lastChecked": "2026-12-17T11:59:21.799Z",
+      "lastChecked": "2026-12-18T11:42:01.800Z",
       "lastChanged": null,
       "status": "error",
       "error": "HTTP 429"
@@ -176,16 +176,16 @@
       "name": "The Marchig Animal Welfare Trust",
       "url": "https://marchigtrust.org/",
       "contentHash": "e83e008a3749833f3d3f18cec803e5159b77c3d679a359043ada320d5ed84feb",
-      "lastChecked": "2026-12-17T11:59:22.422Z",
+      "lastChecked": "2026-12-18T11:42:02.497Z",
       "lastChanged": "2026-09-18T10:09:03.013Z",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "HTTP 403"
     },
     "packard-foundation": {
       "name": "The David and Lucile Packard Foundation",
       "url": "https://www.packard.org/initiative/ocean-initiative/",
       "contentHash": "0da2490c2d505d82b7fd7cc6d704bc43a5e18ee8a061867d46687d25244724c5",
-      "lastChecked": "2026-12-17T11:59:24.481Z",
+      "lastChecked": "2026-12-18T11:42:03.086Z",
       "lastChanged": "2026-11-03T13:06:43.046Z",
       "status": "ok",
       "error": null
@@ -193,9 +193,9 @@
     "ufaw": {
       "name": "Science for Animal Welfare (formerly Universities Federation for Animal Welfare, UFAW)",
       "url": "https://scienceforanimalwelfare.org/",
-      "contentHash": "b4e79e85c3367f448d3152023b26a3d2c304a679728ac756b1eea76a9559df95",
-      "lastChecked": "2026-12-17T11:59:25.191Z",
-      "lastChanged": "2026-12-14T23:42:11.110Z",
+      "contentHash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+      "lastChecked": "2026-12-18T11:42:03.813Z",
+      "lastChanged": "2026-12-18T11:42:03.813Z",
       "status": "ok",
       "error": null
     },
@@ -203,7 +203,7 @@
       "name": "Humane Slaughter Association (HSA)",
       "url": "https://www.hsa.org.uk/grants-awards/grants-awards",
       "contentHash": null,
-      "lastChecked": "2026-12-17T11:59:25.834Z",
+      "lastChecked": "2026-12-18T11:42:04.516Z",
       "lastChanged": null,
       "status": "error",
       "error": "HTTP 403"
@@ -212,7 +212,7 @@
       "name": "Aquatic Life Institute (ALI)",
       "url": "https://www.ali.fish/about",
       "contentHash": "a6749f83f32bca1662677a616d5c87049d1a91f11e61896e86ba03c1031083a6",
-      "lastChecked": "2026-12-17T11:59:26.384Z",
+      "lastChecked": "2026-12-18T11:42:05.072Z",
       "lastChanged": "2026-11-05T13:36:43.446Z",
       "status": "ok",
       "error": null
@@ -220,36 +220,36 @@
     "worldfish": {
       "name": "WorldFish",
       "url": "https://worldfishcenter.org/about-us",
-      "contentHash": "b57deee535e18ec9ab9924ad92a5655cc8cd2147521d8318c4eef63314c126be",
-      "lastChecked": "2026-12-17T11:59:27.687Z",
-      "lastChanged": "2026-12-17T11:59:27.687Z",
+      "contentHash": "375218badbecb2d0f14642f3bfeeac093b42b2f27548a043dd20fb55800d8216",
+      "lastChecked": "2026-12-18T11:42:05.679Z",
+      "lastChanged": "2026-12-18T11:42:05.679Z",
       "status": "ok",
       "error": null
     },
     "eurogroup-for-animals": {
       "name": "Eurogroup for Animals",
       "url": "https://www.eurogroupforanimals.org/who-we-are",
-      "contentHash": "46d0deed8d519e5c5f9305dcf159b614817ae7f69e0f89e5d9e2b0ddfbd67d3d",
-      "lastChecked": "2026-12-17T11:59:28.734Z",
-      "lastChanged": "2026-12-17T11:59:28.734Z",
+      "contentHash": "193cb6e20bfa2e9cd88d649df7ab8fc437036234a9e3ebd4f5f4072ba46d6d05",
+      "lastChecked": "2026-12-18T11:42:06.779Z",
+      "lastChanged": "2026-12-18T11:42:06.779Z",
       "status": "ok",
       "error": null
     },
     "sustainable-fisheries-partnership": {
       "name": "Sustainable Fisheries Partnership (SFP)",
       "url": "https://sustainablefish.org/about-us/",
-      "contentHash": "640ad7718052fee8f6515d6642e7daa8d2915714fa1b311c161a96f7f0d6db78",
-      "lastChecked": "2026-12-17T11:59:30.838Z",
-      "lastChanged": "2026-12-10T21:30:25.922Z",
+      "contentHash": "b6e178eaf315b14a9f817258c0e9c99f5c8509d008c511e254b96db5805bfbab",
+      "lastChecked": "2026-12-18T11:42:08.076Z",
+      "lastChanged": "2026-12-18T11:42:08.076Z",
       "status": "ok",
       "error": null
     },
     "aquaculture-stewardship-council": {
       "name": "Aquaculture Stewardship Council (ASC)",
       "url": "https://asc-aqua.org/about-asc/",
-      "contentHash": "b18c2cc1f8fd52ff38d16cd286e362315c03e50804349b79fe7e1684a7d0c5a6",
-      "lastChecked": "2026-12-17T11:59:31.578Z",
-      "lastChanged": "2026-12-14T23:42:16.713Z",
+      "contentHash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+      "lastChecked": "2026-12-18T11:42:08.635Z",
+      "lastChanged": "2026-12-18T11:42:08.635Z",
       "status": "ok",
       "error": null
     }
